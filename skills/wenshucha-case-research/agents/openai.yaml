@@ -1,0 +1,4 @@
+interface:
+  display_name: "文书查 · AI 类案研究顾问"
+  short_description: "用文书查 MCP 检索中国裁判文书，对照案情、判决主文和引用原句"
+  default_prompt: "请用 $wenshucha-case-research 查找买卖合同中欠条与部分还款的相关判决，列出关键差异和可核对的原句。"
