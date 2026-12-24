@@ -1,6 +1,19 @@
 # 文书查 · 企业法律数据工具
 
-四个免费 Agent Skills。先用合成样例看交付结果，再决定是否接入真实数据。支持本地 Python 3.9+，只用标准库。安装后直接说“用合成样例演示”，无需登录、无需提交资料。联网检索使用限额试用或已授权的文书查 MCP。
+[文书查官网](https://www.wenshucha.com/) · 深圳星谱网络科技有限公司
+
+我们为律所、企业法务和法律科技团队提供中国裁判文书检索、引文核验、案件台账整理与数据接入服务。
+
+| 项目需求 | 查看样例与联系商务 |
+|---|---|
+| 自建案件系统、迁移台账、批量导入文书 | [查看字段样例，提交对接需求](https://www.wenshucha.com/solutions/legal-data-integration/?utm_source=github&utm_medium=readme&utm_campaign=skill_repo_own#inquiry) |
+| 为客户交付知识库、核对授权范围与本地部署条件 | [查看验收样本，咨询项目报价](https://www.wenshucha.com/solutions/legal-data-integrators/?utm_source=github&utm_medium=readme&utm_campaign=skill_repo_partner#sample-inquiry) |
+
+商务邮箱 [chenjiaxin@wenshucha.com](mailto:chenjiaxin@wenshucha.com) · 商务电话 131-6872-7779。咨询只需说明场景、预计数量和交付方式，请勿发送真实案卷、合同原文、密钥或个人信息。
+
+## 四款企业工具
+
+技能安装免费，在线数据服务有试用额度。先用合成样例看交付结果，再决定是否接入真实数据。支持本地 Python 3.9+，只用标准库。安装后直接说“用合成样例演示”，无需登录、无需提交资料。联网检索使用限额试用或已授权的文书查 MCP。
 
 | 你的任务 | 选择工具 | 能拿到什么 |
 |---|---|---|
@@ -11,7 +24,7 @@
 
 ### 安装
 
-使用 [发行包](https://github.com/jack0752168/wenshucha-legal-skills/releases/tag/v1.1.0) 或运行对应一行。通用包和 WorkBuddy 专用包二选一。
+使用 [发行包](https://github.com/jack0752168/wenshucha-legal-skills/releases/tag/v1.1.1) 或运行对应一行。通用包和 WorkBuddy 专用包二选一。
 
 ```sh
 npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-case-batch
@@ -24,10 +37,7 @@ npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-citation-che
 
 先选十到二十道脱敏测试题或一份本地 CSV，记录期望值，再分开统计可定位、需复核、未覆盖。不要发送原始合同、卷宗或个人信息。脚本本身不自动联络销售，宿主的文件权限与联网设置请另行核对。
 
-- 自建法务系统可[查看数据接入样例和询价表](https://www.wenshucha.com/solutions/legal-data-integration/?utm_campaign=skill_repo_own#inquiry)。
-- 为客户交付项目可[核对授权、本地部署与样本要求](https://www.wenshucha.com/solutions/legal-data-integrators/?utm_campaign=skill_repo_partner#sample-inquiry)。
-
-**English** · Free Chinese case search and data quality checks, contract evidence, case ledger reconciliation and same-case citation checks. Start with synthetic demos. Network access uses a capped trial. No license to redistribute the underlying dataset.
+**English** · [Wenshucha](https://www.wenshucha.com/) provides Chinese court data tools for legal teams, law firms and software integrators. [Enterprise integration and sample requests](https://www.wenshucha.com/solutions/legal-data-integrators/#sample-inquiry). Free Chinese case search and data quality checks, contract evidence, case ledger reconciliation and same-case citation checks. Start with synthetic demos. Network access uses a capped trial. No license to redistribute the underlying dataset.
 
 ---
 

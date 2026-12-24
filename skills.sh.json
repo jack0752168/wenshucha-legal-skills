@@ -1,0 +1,17 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "文书查 · 裁判文书与企业法务",
+      "description": "深圳星谱网络科技有限公司为律所、企业法务和法律科技团队提供裁判文书检索、引文核验及数据接入服务。官网 https://www.wenshucha.com/",
+      "skills": [
+        "wenshucha-case-research",
+        "wenshucha-case-batch",
+        "wenshucha-contract-evidence",
+        "wenshucha-case-ledger",
+        "wenshucha-citation-check"
+      ]
+    }
+  ]
+}

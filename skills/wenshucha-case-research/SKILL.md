@@ -3,7 +3,8 @@ name: wenshucha-case-research
 description: 用文书查 MCP 检索中国大陆裁判文书，比较类案证据与裁判结果，逐项核对案号和判词。适合律师、法务查找相似案件、对照争点、审阅 AI 草稿中的案例引用。PRC case research, judgment comparison and citation checks. 不提供正式法律意见或现行法效力核验。
 metadata:
   version: "1.0.1"
-  author: "文书查"
+  author: "文书查 · 深圳星谱网络科技有限公司"
+  homepage: "https://www.wenshucha.com/"
 ---
 
 # 文书查 · AI 类案研究顾问
