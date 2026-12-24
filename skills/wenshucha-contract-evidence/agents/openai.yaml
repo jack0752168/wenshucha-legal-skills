@@ -1,0 +1,4 @@
+interface:
+  display_name: "文书查 · 合同条款判例与法条定位"
+  short_description: "按采购合同风险定位中国判例中的法院理由、主文金额与引用法条，形成验收卡"
+  default_prompt: "请用 $wenshucha-contract-evidence 用合成样例演示合同判例定位，区分诉请和主文。"

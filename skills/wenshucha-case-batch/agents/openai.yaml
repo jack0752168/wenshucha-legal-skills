@@ -1,0 +1,4 @@
+interface:
+  display_name: "文书查 · 裁判文书批量检索与样本验收"
+  short_description: "分主题检索裁判文书，在本地检查台账缺项和裁判理由、结果的原文位置"
+  default_prompt: "请用 $wenshucha-case-batch 用合成样例演示文书验收，告诉我哪些记录要复核。"

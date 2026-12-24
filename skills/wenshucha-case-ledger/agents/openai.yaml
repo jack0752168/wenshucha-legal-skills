@@ -1,0 +1,4 @@
+interface:
+  display_name: "文书查 · 案号批量核对与台账补全"
+  short_description: "核对案件台账和参考表的案号，分开列出可以补全的字段及需人工核实的冲突"
+  default_prompt: "请用 $wenshucha-case-ledger 离线演示台账补全和同号冲突。"

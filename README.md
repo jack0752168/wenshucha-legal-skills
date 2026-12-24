@@ -1,4 +1,37 @@
-# 文书查 · AI 类案研究顾问
+# 文书查 · 企业法律数据工具
+
+四个免费 Agent Skills。先用合成样例看交付结果，再决定是否接入真实数据。支持本地 Python 3.9+，只用标准库。安装后直接说“用合成样例演示”，无需登录、无需提交资料。联网检索使用限额试用或已授权的文书查 MCP。
+
+| 你的任务 | 选择工具 | 能拿到什么 |
+|---|---|---|
+| 法律知识库选型 | [裁判文书批量检索与整理](skills/wenshucha-case-batch) | 多主题候选表、同号清单、按文书类型计算的字段完整性和原文定位结果 |
+| 评测合同审查 AI | [合同条款相关判例与法条定位](skills/wenshucha-contract-evidence) | 单案理由和主文位置、金额及部分文书引用条文，现行效力需另核 |
+| 案件系统迁移 | [案号批量核对与台账补全](skills/wenshucha-case-ledger) | 只读对照后的缺失值建议、冲突和同号清单 |
+| 审阅 AI 生成的法律文稿 | [判词引用核验](skills/wenshucha-citation-check) | 同案逐字比对、格式差异和待人工复核项 |
+
+### 安装
+
+使用 [发行包](https://github.com/jack0752168/wenshucha-legal-skills/releases/tag/v1.1.0) 或运行对应一行。通用包和 WorkBuddy 专用包二选一。
+
+```sh
+npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-case-batch
+npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-contract-evidence
+npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-case-ledger
+npx skills add jack0752168/wenshucha-legal-skills --skill wenshucha-citation-check
+```
+
+### 用自己的数据验收
+
+先选十到二十道脱敏测试题或一份本地 CSV，记录期望值，再分开统计可定位、需复核、未覆盖。不要发送原始合同、卷宗或个人信息。脚本本身不自动联络销售，宿主的文件权限与联网设置请另行核对。
+
+- 自建法务系统可[查看数据接入样例和询价表](https://www.wenshucha.com/solutions/legal-data-integration/?utm_campaign=skill_repo_own#inquiry)。
+- 为客户交付项目可[核对授权、本地部署与样本要求](https://www.wenshucha.com/solutions/legal-data-integrators/?utm_campaign=skill_repo_partner#sample-inquiry)。
+
+**English** · Free Chinese case search and data quality checks, contract evidence, case ledger reconciliation and same-case citation checks. Start with synthetic demos. Network access uses a capped trial. No license to redistribute the underlying dataset.
+
+---
+
+## 已有工具 · AI 类案研究顾问
 
 **免费 Agent Skill，支持中国大陆裁判文书检索、案情对照及判词复核。** 适用于律师、企业法务及法律研究人员。中英文提问均可，检索词会转成简体中文。
 

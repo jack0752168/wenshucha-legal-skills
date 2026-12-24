@@ -1,0 +1,4 @@
+interface:
+  display_name: "文书查 · AI 法律文稿引用核验"
+  short_description: "按案号把 AI 法律文稿中的判词与同案正文逐字比对并标出不一致位置"
+  default_prompt: "请用 $wenshucha-citation-check 离线演示真实引文与改写句怎样区分。"
