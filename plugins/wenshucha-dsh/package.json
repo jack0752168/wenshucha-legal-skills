@@ -1,0 +1,35 @@
+{
+  "name": "wenshucha-dsh",
+  "version": "1.0.0",
+  "description": "Five Wenshucha research workflows for mainland Chinese judgments, docket checks and quotation review.",
+  "type": "module",
+  "main": "./index.js",
+  "files": [
+    "index.js",
+    "catalog.json",
+    "resources",
+    "cordis.patch.yml",
+    "icon.png",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "legal-research",
+    "case-law",
+    "wenshucha"
+  ],
+  "homepage": "https://www.wenshucha.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jack0752168/wenshucha-legal-skills.git",
+    "directory": "plugins/wenshucha-dsh"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "深圳星谱网络科技有限公司",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

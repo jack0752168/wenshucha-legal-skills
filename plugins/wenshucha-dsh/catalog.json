@@ -1,0 +1,17 @@
+{
+  "wenshucha-case-batch": {
+    "description": "批量检索中国裁判文书，整理案件台账，离线核对 CSV 的空值、同号记录、裁判理由和结果是否能在正文定位。适用于法律知识库入库、数据采购抽样和企业法务台账核查。 Search mainland Chinese judgments by topic. Audit a local CSV for missing fields, repeated identifiers and evidence traceability."
+  },
+  "wenshucha-case-ledger": {
+    "description": "批量核对中国法院案号，标出案件台账重号、法院和裁判日期冲突，按案号生成缺失字段补全建议。适用于企业法务、律所和案件管理系统数据迁移。 Match Chinese case numbers against a reference CSV or MCP, flag conflicts and suggest missing court and judgment dates without overwriting records."
+  },
+  "wenshucha-case-research": {
+    "description": "用文书查 MCP 检索中国大陆裁判文书，比较类案证据与裁判结果，逐项核对案号和判词。适合律师、法务查找相似案件、对照争点、审阅 AI 草稿中的案例引用。PRC case research, judgment comparison and citation checks. 不提供正式法律意见或现行法效力核验。"
+  },
+  "wenshucha-citation-check": {
+    "description": "核查 AI 生成的法律文稿、诉状或研究报告引用的中国裁判文书。按案号比对判词原句，定位字符范围，区分逐字命中、格式差异、未匹配和缺正文，输出人工复核清单。 Verify Chinese judgment quotes in AI drafts against same-case text, with exact locations and a review queue for mismatches."
+  },
+  "wenshucha-contract-evidence": {
+    "description": "为合同审查 AI 和企业法务查找采购、验收、付款、违约金条款相关判例，定位裁判理由、主文原句和判决引用的部分法条，区分诉请与实际裁判。适用于制作可核查的合同风险测试题，不判断法规现行效力。 Trace Chinese contract issues to court reasoning, order amounts and statutory references. Designed for contract AI evaluation, not current-law validation."
+  }
+}
